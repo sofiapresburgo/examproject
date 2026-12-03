@@ -54,10 +54,11 @@ section {
 }
 
 section h2 {
-  margin: 0;
+  margin: 0 0 1rem;
 }
 
-.eyebrow {
+.eyebrow,
+.category {
   color: #2851c7;
   font-size: 0.8rem;
   font-weight: bold;
@@ -68,10 +69,6 @@ section h2 {
   padding: 2.5rem;
   background: #fff1eb;
   text-align: center;
-}
-
-#about h2 {
-  color: #242033;
 }
 
 #about > p:last-child {
@@ -88,6 +85,65 @@ section h2 {
   margin-bottom: 1.5rem;
 }
 
+.carousel-inner img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+}
+
+#stories {
+  padding: 2rem;
+}
+
+.story-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.story-card {
+  flex: 1 1 250px;
+  padding: 1rem;
+  background: #fff1eb;
+}
+
+.story-photo {
+  display: flex;
+  min-height: 200px;
+  align-items: center;
+  justify-content: center;
+  background: #a9c2ff;
+  color: #242033;
+  font-weight: bold;
+}
+
+.story-card h3 {
+  margin-top: 0;
+}
+
+#newsletter {
+  padding: 2rem;
+  background: #ff514d;
+}
+
+#newsletter form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+#newsletter input {
+  padding: 0.5rem;
+}
+
+#newsletter button {
+  padding: 0.5rem 1rem;
+  border: 0;
+  background: #2851c7;
+  color: #ffffff;
+}
+
 footer {
   padding: 1.5rem 6%;
   background: #242033;
@@ -95,7 +151,7 @@ footer {
 }
 
 footer p {
-  margin: 0;
+  margin: 0.5rem 0;
 }
 
 @media (max-width: 650px) {
@@ -106,5 +162,9 @@ footer p {
 
   nav {
     flex-wrap: wrap;
+  }
+
+  .carousel-inner img {
+    height: 260px;
   }
 }
