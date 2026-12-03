@@ -57,6 +57,37 @@ section h2 {
   margin: 0;
 }
 
+.eyebrow {
+  color: #2851c7;
+  font-size: 0.8rem;
+  font-weight: bold;
+  letter-spacing: 0.1rem;
+}
+
+#about {
+  padding: 2.5rem;
+  background: #fff1eb;
+  text-align: center;
+}
+
+#about h2 {
+  color: #242033;
+}
+
+#about > p:last-child {
+  max-width: 700px;
+  margin: 1rem auto 0;
+}
+
+#featured {
+  padding: 2rem;
+  background: #ffffff;
+}
+
+#featured > h2 {
+  margin-bottom: 1.5rem;
+}
+
 footer {
   padding: 1.5rem 6%;
   background: #242033;
