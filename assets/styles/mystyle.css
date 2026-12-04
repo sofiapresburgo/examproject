@@ -108,17 +108,18 @@ section h2 {
 }
 
 .story-photo {
-  display: flex;
-  min-height: 200px;
-  align-items: center;
-  justify-content: center;
-  background: #a9c2ff;
-  color: #242033;
-  font-weight: bold;
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
 }
 
 .story-card h3 {
   margin-top: 0;
+}
+
+.story-description {
+  margin-bottom: 0;
 }
 
 #newsletter {
