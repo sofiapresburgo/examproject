@@ -122,6 +122,11 @@ section h2 {
 #stories {
   padding: 2rem;
 }
+ 
+a,
+a:visited {
+  color: #242033;
+}
 
 .story-list {
   display: flex;
