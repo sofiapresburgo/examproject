@@ -19,10 +19,71 @@ body {
   background: #ff514d;
 }
 
-.site-header h1 {
+.brand-name {
   margin: 0;
   font-size: 1.8rem;
+  font-weight: bold;
   text-transform: uppercase;
+}
+
+.hero {
+  display: flex;
+  min-height: 400px;
+  align-items: center;
+  padding: 3rem;
+  background: #ff514d;
+}
+
+.hero-copy {
+  max-width: 700px;
+}
+
+.hero .eyebrow {
+  color: #242033;
+  font-weight: bold;
+  letter-spacing: 0.1rem;
+}
+
+.hero h1 {
+  margin: 0 0 1rem;
+  color: #242033;
+  font-size: 5rem;
+  line-height: 0.9;
+  text-transform: uppercase;
+}
+
+.hero h1 span {
+  color: #fff1eb;
+}
+
+.hero-intro {
+  margin-bottom: 1.5rem;
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+.hero-button {
+  display: inline-block;
+  padding: 0.8rem 1rem;
+  background: #2851c7;
+  color: #ffffff;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.hero-button:hover {
+  background: #242033;
+}
+
+@media (max-width: 650px) {
+  .hero {
+    min-height: 330px;
+    padding: 2rem;
+  }
+
+  .hero h1 {
+    font-size: 3.5rem;
+  }
 }
 
 nav {
