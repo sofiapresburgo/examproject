@@ -180,6 +180,31 @@ section h2 {
   object-fit: cover;
 }
 
+.carousel-caption {
+  background: #ff514d;
+  color: #242033;
+  padding: 0.8rem;
+}
+
+.carousel-caption h3,
+.carousel-caption p {
+  margin: 0;
+}
+
+#featuredCarousel .carousel-inner img {
+  display: block;
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+}
+
+@media (max-width: 650px) {
+  #featuredCarousel .carousel-inner img {
+    height: 260px;
+  }
+}
+
+
 /* Stories section */
 #stories {
   padding: 3rem 2rem;
