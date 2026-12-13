@@ -1,0 +1,136 @@
+---
+title: "Milan After Class"
+subtitle: "A student guide to Milan"
+author: "Sofia Presburgo"
+format:
+  revealjs:
+    theme: beige
+    slide-number: true
+    slide-level: 1
+---
+
+# The Idea
+
+![Milan After Class logo](../assets/images/milan-after-class-logo.svg){width="180"}
+
+Milan is full of places to discover, yet students often end up scrolling endlessly without knowing where to go between lectures or in the evening.
+
+**Milan After Class** is a student-friendly guide to making the most of the city after class.
+
+The project aims to help university students find practical, approachable ideas to eat, drink, go out, and explore Milan.
+
+
+# Target Audience
+
+The project is mainly aimed at:
+
+- **University students** looking for budget-friendly, accessible plans between classes and at night.
+- **Young people and newcomers in Milan** who want curated local suggestions without feeling overwhelmed.
+- **Curious explorers** looking for a mix of food spots, aperitivo, nightlife, and cultural landmarks.
+
+The website uses an informal, direct tone organized around four clear moments of the day.
+
+
+# The Four Categories
+
+The guide is structured around four curated plans in Milan, each with a dedicated page:
+
+- **Eat** — Princi on Corso Venezia, for a quick bite between lectures.
+- **Drink** — An evening by the Navigli, for aperitivo and drinks with friends.
+- **Go out** — Gattopardo, for a night out inside a former church.
+- **Explore** — Museo del Cenacolo Vinciano, to discover Leonardo da Vinci’s *The Last Supper* in Milan.
+
+
+# The Website Design
+
+The project is built as a **multi-page website** combining an editorial landing page with four category subpages (`eat.html`, `drink.html`, `go-out.html`, `explore.html`):
+
+- **Home & Hero:** bold visual opening with a clear call-to-action linking directly to the city preview.
+- **About & Featured Carousel:** project story paired with a **Bootstrap 5** image carousel.
+- **Pick Your Plan:** four colour-coded cards linking to the category guides and matching Instagram posts.
+- **Newsletter & Contact:** email sign-up prototype and direct contact/Instagram links.
+
+**Design Choices**
+- A high-contrast editorial palette (`#fff1eb`, `#ff514d`, `#c9ef83`, `#2851c7`, `#242033`).
+- Clean horizontal navigation and responsive breakpoints (`1050px`, `768px`, `560px`).
+
+
+# Technologies Used
+
+- **HTML5:** used to structure the semantic content across the homepage and the four category pages.
+- **CSS3 (`mystyle.css`):** used to define the colour palette, typography (`clamp()`), Flexbox layouts and responsive media queries.
+- **Bootstrap 5:** used to power the interactive image carousel and its controls.
+- **Google Maps:** embedded via `<iframe>` on each category page to show exact locations.
+
+**Development tools:** Visual Studio Code, W3C Validator and GitHub Pages.
+
+
+# Development Process
+
+1. **Planning:** defining the student-oriented concept, brand identity and four core categories.
+2. **HTML structure:** building semantic sections for `index.html` and the four local category subpages.
+3. **CSS styling:** designing the custom stylesheet, colour-coded cards and responsive layouts across viewports.
+4. **Bootstrap & embeds:** integrating the Bootstrap carousel and Google Maps `<iframe>` embeds.
+5. **Testing & documentation:** validating HTML/CSS, checking links on GitHub Pages and documenting media credits in `README.md`.
+
+The project was developed iteratively, refining alignment and responsiveness step by step.
+
+
+# Social Media Strategy
+
+::::: {.columns}
+
+:::: {.column width="62%"}
+**Instagram (`@milanoafterclass`)** works alongside the website as the visual discovery channel:
+
+- **Instagram:** introduces each recommendation with short, graphic posts and carousels tailored to students.
+- **Website:** expands each post with practical details, location maps, and structured navigation.
+- **Cross-linking:** every card and guide connects directly to its matching Instagram post to create a unified ecosystem.
+::::
+
+:::: {.column width="38%"}
+![Phone mockup of Milan After Class](../assets/images/phonemac-2.png){width="180"}
+::::
+
+:::::
+
+
+# Email Marketing Strategy
+
+- **Student newsletter:** a dedicated sign-up section to share curated ideas for upcoming breaks in Milan.
+- **Focused content:** highlights new spots, seasonal student plans, and cultural tips without clutter.
+- **Clear call-to-action:** direct links back to the website guides and Instagram posts.
+- **Goal:** keeping students engaged beyond a single visit and building a recurring community.
+
+
+# Future Developments
+
+In the future, the project can grow in several directions:
+
+- **Interactive newsletter with JavaScript:** adding client-side email validation, confirmation feedback, and a real mailing-list integration.
+- **More spots per category:** expanding *Eat*, *Drink*, *Go out*, and *Explore* with new student-reviewed locations and filters.
+- **Social & community growth:** publishing regular Instagram Reels/Stories and collecting student tips across Milan universities.
+
+
+# Lessons Learned
+
+Working on this project showed how semantic HTML and modular CSS work together—and how even a single misplaced brace or image proportion can affect the entire page flow.
+
+I learned to inspect layouts across screen sizes, debug issues methodically and validate code before publishing.
+
+**Working on this project helped me to:**
+
+- Gain practical confidence in structuring a multi-page responsive website from scratch.
+- Manage Flexbox, media queries, and Bootstrap components without layout conflicts.
+- Document design choices, external sources, and media attribution transparently.
+
+
+# Credits & AI Use
+
+**ChatGPT** and **Google Gemini AI** were used as learning, debugging and creative support tools during development:
+
+- **HTML & CSS:** explaining layout behavior, troubleshooting Flexbox/media-query issues and refining responsive alignment.
+- **Visuals & content:** generating the *Drink* carousel image (`navigli.image.jpeg`) and supporting the *Drink* chat mockup.
+- **Media attribution:** external references from **Pinterest**, **Google Share**, **Bootstrap 5** and **Google Maps** *(full links listed in `README.md`)*.
+
+All AI suggestions and visual assets were reviewed, adapted and validated by me.

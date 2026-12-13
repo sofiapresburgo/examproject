@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Milan After Class profile icon</title>
+  <desc id="desc">A coral square with a bold plum M, cobalt underline and pale lime after-class spark.</desc>
+  <rect width="512" height="512" rx="92" fill="#FF514D"/>
+  <path d="M90 341V151h57l109 123 109-123h57v190h-66V251L256 375 156 251v90H90Z" fill="#242033"/>
+  <path d="M116 405h280" stroke="#2851C7" stroke-width="25" stroke-linecap="round"/>
+  <circle cx="410" cy="103" r="49" fill="#C9EF83"/>
+  <path d="M400 80h20v46h-20zM387 93h46v20h-46z" fill="#242033"/>
+</svg>

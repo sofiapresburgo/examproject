@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="title desc">
+  <title id="title">Milan After Class</title>
+  <desc id="desc">Bold student city guide logo in coral, cobalt blue, pale lime and deep plum.</desc>
+  <rect x="12" y="12" width="246" height="246" rx="34" fill="#FF514D"/>
+  <path d="M49 172V83h30l43 49 43-49h30v89h-32v-43l-41 45-41-45v43H49Z" fill="#242033"/>
+  <circle cx="208" cy="67" r="23" fill="#C9EF83"/>
+  <path d="M203 57h10v20h-10zM198 69h20v9h-20z" fill="#242033"/>
+  <path d="M67 198h137" stroke="#2851C7" stroke-width="12" stroke-linecap="round"/>
+  <text x="302" y="124" fill="#242033" font-family="Arial, Helvetica, sans-serif" font-size="78" font-weight="900" letter-spacing="-4">MILAN</text>
+  <rect x="304" y="145" width="500" height="74" rx="8" fill="#2851C7"/>
+  <text x="326" y="198" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="47" font-weight="900" letter-spacing="2">AFTER CLASS</text>
+  <circle cx="828" cy="182" r="17" fill="#C9EF83"/>
+</svg>
