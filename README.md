@@ -5,7 +5,7 @@
 
 ## How to view the project
 
-**Live website:** [Visit Milan After Class](https://sofiapresburgo.github.io/examproject/).
+**Live website:** [Visit Milan After Class] (https://sofiapresburgo.github.io/milan-after-class/).
 
 ## Repository structure
 

@@ -496,6 +496,18 @@ footer p {
   font-size: 0.95rem;
 }
 
+.footer-credit {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+.footer-credit a {
+  color: inherit;
+  text-decoration: underline;
+}
+
+
 .contact-links {
   display: flex;
   flex-wrap: wrap;
