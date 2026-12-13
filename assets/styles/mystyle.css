@@ -204,6 +204,52 @@ section {
   color: #2851c7;
 }
 
+#milan-video {
+  padding: 2rem;
+  background: #242033;
+  color: #fff1eb;
+}
+
+#milan-video h2 {
+  margin: 0 0 1.5rem;
+  color: #fff1eb;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+}
+
+#milan-video .eyebrow {
+  color: #c9ee83;
+}
+
+.video-container {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #000000;
+}
+
+.video-container iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.video-credit {
+  margin: 0.75rem 0 0;
+  font-size: 0.9rem;
+}
+
+.video-credit a,
+.video-credit a:visited {
+  color: #c9ee83;
+}
+
+@media (max-width: 650px) {
+  #milan-video {
+    padding: 1.5rem;
+  }
+}
+
 /* Featured & Carousel */
 #featured {
   padding: 4.5rem 8%;
