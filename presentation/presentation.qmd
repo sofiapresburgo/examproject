@@ -6,12 +6,12 @@ format:
   revealjs:
     theme: beige
     slide-number: true
-    slide-level: 1
+
 ---
 
-# The Idea
+## The Idea
 
-![Milan After Class logo](../assets/images/milan-after-class-logo.svg){width="180"}
+<img src="../assets/images/milan-after-class-logo.svg" alt="Milan After Class logo" width="180">
 
 Milan is full of places to discover, yet students often end up scrolling endlessly without knowing where to go between lectures or in the evening.
 
@@ -20,7 +20,7 @@ Milan is full of places to discover, yet students often end up scrolling endless
 The project aims to help university students find practical, approachable ideas to eat, drink, go out, and explore Milan.
 
 
-# Target Audience
+## Target Audience
 
 The project is mainly aimed at:
 
@@ -31,7 +31,7 @@ The project is mainly aimed at:
 The website uses an informal, direct tone organized around four clear moments of the day.
 
 
-# The Four Categories
+## The Four Categories
 
 The guide is structured around four curated plans in Milan, each with a dedicated page:
 
@@ -41,7 +41,7 @@ The guide is structured around four curated plans in Milan, each with a dedicate
 - **Explore** — Museo del Cenacolo Vinciano, to discover Leonardo da Vinci’s *The Last Supper* in Milan.
 
 
-# The Website Design
+## The Website Design {.smaller}
 
 The project is built as a **multi-page website** combining an editorial landing page with four category subpages (`eat.html`, `drink.html`, `go-out.html`, `explore.html`):
 
@@ -55,7 +55,7 @@ The project is built as a **multi-page website** combining an editorial landing 
 - Clean horizontal navigation and responsive breakpoints (`1050px`, `768px`, `560px`).
 
 
-# Technologies Used
+## Technologies Used {.smaller}
 
 - **HTML5:** used to structure the semantic content across the homepage and the four category pages.
 - **CSS3 (`mystyle.css`):** used to define the colour palette, typography (`clamp()`), Flexbox layouts and responsive media queries.
@@ -65,7 +65,7 @@ The project is built as a **multi-page website** combining an editorial landing 
 **Development tools:** Visual Studio Code, W3C Validator and GitHub Pages.
 
 
-# Development Process
+## Development Process {.smaller}
 
 1. **Planning:** defining the student-oriented concept, brand identity and four core categories.
 2. **HTML structure:** building semantic sections for `index.html` and the four local category subpages.
@@ -76,12 +76,12 @@ The project is built as a **multi-page website** combining an editorial landing 
 The project was developed iteratively, refining alignment and responsiveness step by step.
 
 
-# Social Media Strategy
+## Social Media Strategy {.smaller}
 
 ::::: {.columns}
 
 :::: {.column width="62%"}
-**Instagram (`@milanoafterclass`)** works alongside the website as the visual discovery channel:
+**Instagram ([@milanoafterclass](https://www.instagram.com/milanoafterclass/))** works alongside the website as the visual discovery channel:
 
 - **Instagram:** introduces each recommendation with short, graphic posts and carousels tailored to students.
 - **Website:** expands each post with practical details, location maps, and structured navigation.
@@ -89,13 +89,15 @@ The project was developed iteratively, refining alignment and responsiveness ste
 ::::
 
 :::: {.column width="38%"}
-![Phone mockup of Milan After Class](../assets/images/phonemac-2.png){width="180"}
+<img src="../assets/images/phonemac-2.png"
+     alt="Milan After Class Instagram profile on a phone"
+     width="300"
+     style="margin-left: 100px; position: relative; top: -100px;">
 ::::
 
 :::::
 
-
-# Email Marketing Strategy
+## Email Marketing Strategy
 
 - **Student newsletter:** a dedicated sign-up section to share curated ideas for upcoming breaks in Milan.
 - **Focused content:** highlights new spots, seasonal student plans, and cultural tips without clutter.
@@ -103,7 +105,7 @@ The project was developed iteratively, refining alignment and responsiveness ste
 - **Goal:** keeping students engaged beyond a single visit and building a recurring community.
 
 
-# Future Developments
+## Future Developments
 
 In the future, the project can grow in several directions:
 
@@ -112,7 +114,7 @@ In the future, the project can grow in several directions:
 - **Social & community growth:** publishing regular Instagram Reels/Stories and collecting student tips across Milan universities.
 
 
-# Lessons Learned
+## Lessons Learned {.smaller}
 
 Working on this project showed how semantic HTML and modular CSS work together—and how even a single misplaced brace or image proportion can affect the entire page flow.
 
@@ -125,7 +127,7 @@ I learned to inspect layouts across screen sizes, debug issues methodically and 
 - Document design choices, external sources, and media attribution transparently.
 
 
-# Credits & AI Use
+## Credits & AI Use {.smaller}
 
 **ChatGPT** and **Google Gemini AI** were used as learning, debugging and creative support tools during development:
 
