@@ -27,6 +27,7 @@
     - `navigli.image.jpeg` (*Drink* carousel slide) — generated with Google Gemini AI.
     - `cover 3 post milan after class.png` (*Drink* card in *Your plan*) — chat mockup and editorial cover created with AI support and edited by the author.
     - Graphic overlays and editorial layout customizations across post covers — edited by the author.
+- **Video:** [Pexels — ](https://www.pexels.com/it-it/video/punto-di-riferimento-italia-architettura-statua-12256583/)
   - **Carousel & "Your plan" web sources:**
     - `table.jpg` (*Eat* carousel slide) — sourced via [Pinterest](https://pin.it/5E7mpaKo0).
     - `clubbing.jpg` (*Go out* carousel slide) — sourced via [Pinterest](https://pin.it/7yecmnRLd).

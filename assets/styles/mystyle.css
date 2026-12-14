@@ -205,26 +205,43 @@ section {
 }
 
 #milan-video {
-  padding: 2rem;
+  padding: 3rem 8%;
   background: #242033;
   color: #fff1eb;
 }
 
-#milan-video h2 {
-  margin: 0 0 1.5rem;
-  color: #fff1eb;
-  font-size: clamp(2rem, 5vw, 3.5rem);
+.video-layout {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3rem;
+  max-width: 1120px;
+  margin: 0 auto;
 }
 
-#milan-video .eyebrow {
+.video-copy {
+  flex: 0 0 35%;
+}
+
+.video-copy .eyebrow {
   color: #c9ee83;
+}
+
+.video-copy h2 {
+  margin: 0;
+  color: #fff1eb;
+  font-size: clamp(2rem, 4vw, 3.5rem);
+}
+
+.video-content {
+  flex: 1;
+  min-width: 0;
 }
 
 .video-container {
   width: 100%;
   max-width: 700px;
-  margin: 0 auto;
-  background: #000000;
+  background: #000;
 }
 
 .video-container video {
@@ -234,19 +251,19 @@ section {
   object-fit: contain;
 }
 
-.video-credit {
-  margin: 0.75rem 0 0;
-  font-size: 0.9rem;
-}
-
-.video-credit a,
-.video-credit a:visited {
-  color: #c9ee83;
-}
-
-@media (max-width: 650px) {
+@media (max-width: 768px) {
   #milan-video {
-    padding: 1.5rem;
+    padding: 2rem 7%;
+  }
+
+  .video-layout {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .video-copy {
+    flex-basis: auto;
   }
 }
 
