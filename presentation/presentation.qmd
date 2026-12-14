@@ -17,7 +17,7 @@ Milan is full of places to discover, yet students often end up scrolling endless
 
 **Milan After Class** is a student-friendly guide to making the most of the city after class.
 
-The project aims to help university students find practical, approachable ideas to eat, drink, go out, and explore Milan.
+The project aims to help university students find practical and approachable ideas to eat, drink, go out and explore Milan.
 
 
 ## Target Audience
@@ -26,9 +26,9 @@ The project is mainly aimed at:
 
 - **University students** looking for budget-friendly, accessible plans between classes and at night.
 - **Young people and newcomers in Milan** who want curated local suggestions without feeling overwhelmed.
-- **Curious explorers** looking for a mix of food spots, aperitivo, nightlife, and cultural landmarks.
+- **Curious explorers** looking for a mix of food spots, aperitivo, nightlife and cultural landmarks.
 
-The website uses an informal, direct tone organized around four clear moments of the day.
+The website uses an informal and direct tone organized around four categories.
 
 
 ## The Four Categories
@@ -84,7 +84,7 @@ The project was developed iteratively, refining alignment and responsiveness ste
 **Instagram ([@milanoafterclass](https://www.instagram.com/milanoafterclass/))** works alongside the website as the visual discovery channel:
 
 - **Instagram:** introduces each recommendation with short, graphic posts and carousels tailored to students.
-- **Website:** expands each post with practical details, location maps, and structured navigation.
+- **Website:** expands each post with practical details, location maps and structured navigation.
 - **Cross-linking:** every card and guide connects directly to its matching Instagram post to create a unified ecosystem.
 ::::
 
@@ -100,7 +100,7 @@ The project was developed iteratively, refining alignment and responsiveness ste
 ## Email Marketing Strategy
 
 - **Student newsletter:** a dedicated sign-up section to share curated ideas for upcoming breaks in Milan.
-- **Focused content:** highlights new spots, seasonal student plans, and cultural tips without clutter.
+- **Focused content:** highlights new spots, seasonal student plans and cultural tips without clutter.
 - **Clear call-to-action:** direct links back to the website guides and Instagram posts.
 - **Goal:** keeping students engaged beyond a single visit and building a recurring community.
 
@@ -109,8 +109,8 @@ The project was developed iteratively, refining alignment and responsiveness ste
 
 In the future, the project can grow in several directions:
 
-- **Interactive newsletter with JavaScript:** adding client-side email validation, confirmation feedback, and a real mailing-list integration.
-- **More spots per category:** expanding *Eat*, *Drink*, *Go out*, and *Explore* with new student-reviewed locations and filters.
+- **Interactive newsletter with JavaScript:** adding client-side email validation, confirmation feedback and a real mailing-list integration.
+- **More spots per category:** expanding *Eat*, *Drink*, *Go out* and *Explore* with new student-reviewed locations and filters.
 - **Social & community growth:** publishing regular Instagram Reels/Stories and collecting student tips across Milan universities.
 
 
@@ -123,8 +123,8 @@ I learned to inspect layouts across screen sizes, debug issues methodically and 
 **Working on this project helped me to:**
 
 - Gain practical confidence in structuring a multi-page responsive website from scratch.
-- Manage Flexbox, media queries, and Bootstrap components without layout conflicts.
-- Document design choices, external sources, and media attribution transparently.
+- Manage Flexbox, media queries and Bootstrap components without layout conflicts.
+- Document design choices, external sources and media attribution transparently.
 
 
 ## Credits & AI Use {.smaller}
